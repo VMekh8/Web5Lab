@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Технологічні рішення майбутнього</title>
+  <link rel="stylesheet" href="main.css" />
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <aside class="left">
+      <section class="block block-1" id="block1">
+        <div class="block-head">
+          <div class="badge">1</div>
+          <h2 class="swap-text" id="text1">Інноваційні Технології</h2>
+        </div>
+
+        <p>Досліджуємо майбутнє разом з передовими технологічними рішеннями, що змінюють наш світ.</p>
+
+        <div class="navigation">
+          <h2>Навігація</h2>
+          <ul>
+            <li><a href="index.html" class="active">Головна</a></li>
+            <li><a href="#">Про нас</a></li>
+            <li><a href="#">Технології</a></li>
+            <li><a href="#">Проекти</a></li>
+            <li><a href="#">Контакти</a></li>
+          </ul>
+        </div>
+
+        <div class="list-ui list-ui-1" id="listUi1" hidden>
+          <div class="ui-title">Список: введення пункту</div>
+          <input class="input" id="listItemInput" type="text" placeholder="Введіть пункт списку" />
+        </div>
+      </section>
+
+      <section class="block block-4" id="block4">
+        <div class="block-head">
+          <div class="badge">4</div>
+          <h3>Наші досягнення</h3>
+        </div>
+
+        <p>За роки роботи ми реалізували понад 200 проектів різної складності. Наші клієнти - це провідні компанії України та зарубіжжя.</p>
+        <p>Ми пишаємося тим, що наші рішення допомагають бізнесу зростати та розвиватися в сучасному цифровому світі.</p>
+
+        <div class="list-ui list-ui-4" id="listUi4" hidden>
+          <div class="ui-title">Список: збереження</div>
+          <button class="btn" id="saveListBtn" type="button">Зберегти список в LocalStorage</button>
+        </div>
+      </section>
+    </aside>
+
+    <div class="divider" aria-hidden="true"></div>
+
+    <section class="right">
+      <header class="block block-2" id="block2">
+        <div class="chip chip-x">x</div>
+        <div class="block-head">
+          <div class="badge badge-2">2</div>
+          <h1 class="swap-text" id="text2">Революція в світі технологій</h1>
+        </div>
+        <div class="num">2</div>
+
+        <div class="list-ui list-ui-2" id="listUi2" hidden>
+          <div class="ui-title">Список: додавання пункту</div>
+          <button class="btn" id="addListBtn" type="button">Додати пункт</button>
+        </div>
+      </header>
+
+      <main class="block block-3" id="block3">
+        <div class="block-head">
+          <div class="badge">3</div>
+          <h2>Ласкаво просимо до світу інновацій</h2>
+        </div>
+
+        <div id="block3Original">
+          <p>Сучасний світ технологій розвивається з неймовірною швидкістю. Щодня з'являються нові рішення, які кардинально змінюють наше життя, роботу та спосіб взаємодії з навколишнім світом.</p>
+
+          <p>Штучний інтелект, машинне навчання, квантові обчислення, біотехнології - все це вже не фантастика, а реальність сьогодення. Ці технології відкривають безмежні можливості для людства.</p>
+
+          <div class="image-gallery">
+            <div class="image-item">
+              <img src="https://media.geeksforgeeks.org/wp-content/uploads/20240319155102/what-is-ai-artificial-intelligence.webp" alt="Штучний інтелект" usemap="#tech-map" />
+            </div>
+            <div class="image-item">
+              <img src="https://biotechworldindia.in/wp-content/uploads/2023/03/5132618-1024x683.jpg" alt="Зелені технології" />
+            </div>
+          </div>
+
+          <div class="map-container">
+            <map name="tech-map">
+              <area shape="rect" coords="0,0,150,75" href="#" alt="ШІ технології" />
+              <area shape="rect" coords="150,75,300,150" href="#" alt="Наші проекти" />
+            </map>
+          </div>
+
+          <div class="content-list">
+            <h3>Основні напрямки розвитку:</h3>
+            <ol>
+              <li>Штучний інтелект та машинне навчання</li>
+              <li>Інтернет речей (IoT)</li>
+              <li>Блокчейн технології</li>
+              <li>Розробка додатків віртуальної реальності</li>
+              <li>Біоінженерія та генна терапія</li>
+            </ol>
+          </div>
+
+          <p>Наша компанія спеціалізується на створенні інноваційних рішень, які допомагають бізнесу адаптуватися до швидкозмінного технологічного середовища. Ми поєднуємо глибокі знання в галузі інформаційних технологій з практичним досвідом впровадження складних проектів.</p>
+
+          <div class="content-list">
+            <h3>Чому обирають нас:</h3>
+            <ul>
+              <li>Експертиза у сфері передових технологій</li>
+              <li>Індивідуальний підхід до кожного клієнта</li>
+              <li>Повний цикл розробки від ідеї до впровадження</li>
+              <li>Постійна технічна підтримка</li>
+              <li>Конкурентоспроможні ціни</li>
+            </ul>
+          </div>
+        </div>
+
+        <section class="panel" id="toolsPanel">
+          <h3>Інструменти (JS)</h3>
+
+          <div class="grid2">
+            <div class="card">
+              <div class="card-title">Площа овала</div>
+              <div class="muted">Результат додається в кінець контенту блока 3 автоматично.</div>
+              <div id="ovalOut" class="result"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-title">Дільники натурального числа</div>
+              <form id="divForm">
+                <label class="label" for="nInput">Введіть N</label>
+                <input class="input" id="nInput" name="n" type="number" min="1" step="1" required />
+                <button class="btn" type="submit">Знайти дільники</button>
+              </form>
+              <div class="muted" id="cookieNote"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Вирівнювання (mouseover + localStorage)</div>
+            <div class="row">
+              <label class="check">
+                <input type="checkbox" id="align1" />
+                <span>Вирівнювати вміст блока 1 по правому краю</span>
+              </label>
+
+              <label class="check">
+                <input type="checkbox" id="align2" />
+                <span>Вирівнювати вміст блока 2 по правому краю</span>
+              </label>
+            </div>
+            <div class="muted">Підказка: наведіть курсор на блоки 1 або 2 (на смартфоні працює як тап/взаємодія).</div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">Ненумерований список (localStorage)</div>
+            <a href="#" id="showListUiLink" class="link">Натисніть, щоб показати елементи форми для списку в блоках 1..5</a>
+            <div class="muted">Після збереження список відновлюється після перезавантаження та показується замість початкового контенту блока 3.</div>
+          </div>
+
+          <div id="listArea" class="list-area" hidden>
+            <div class="list-head">
+              <div class="card-title">Збережений список</div>
+            </div>
+            <ul id="ulView" class="ul-view"></ul>
+          </div>
+        </section>
+
+        <div id="ovalAppendTarget"></div>
+      </main>
+
+      <footer class="block block-5" id="block5">
+        <div class="chip chip-y">y</div>
+
+        <div class="block5-content">
+          <div class="block-head">
+            <div class="badge">5</div>
+            <h3>Зв'яжіться з нами</h3>
+          </div>
+          <p>Готові розпочати свій технологічний проект? Наша команда експертів завжди готова допомогти вам втілити найсміливіші ідеї в життя.</p>
+          <p>Контактна інформація: info@techfuture.ua | +380 44 123-45-67</p>
+        </div>
+
+        <div class="block5-sidebar">
+          <h2>Інновації сьогодні</h2>
+
+          <div class="list-ui list-ui-5" id="listUi5" hidden>
+            <div class="ui-title">Список: видалення</div>
+            <button class="btn btn-danger" id="deleteListBtn" type="button">Видалити список з LocalStorage</button>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </div>
+</body>
+</html>
